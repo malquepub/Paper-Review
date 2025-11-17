@@ -1,0 +1,5 @@
+{
+  "name": "Academic Paper Review",
+  "description": "An AI-powered tool to provide detailed feedback on academic papers. Paste your text, select review criteria, and get instant, constructive analysis to improve your writing.",
+  "requestFramePermissions": []
+}
